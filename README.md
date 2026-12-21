@@ -73,7 +73,7 @@ Later, open **Models** in the sidebar any time to switch models or add your own.
 
 - Windows 10 or 11 (64-bit)
 - 4 GB RAM minimum (8 GB or more recommended), a few GB of free disk space
-- Microsoft Edge or Google Chrome (recommended; otherwise your default browser is used)
+- Any browser
 - Internet connection for the first-time download only; chatting works offline afterwards
 
 ## Privacy & safety
